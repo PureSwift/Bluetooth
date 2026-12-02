@@ -29,7 +29,7 @@ jobs:
     - name: Install CMake and Ninja
       run: apt-get update && apt-get install -y cmake ninja-build
     - name: Configure
-      run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+      run: cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBLUETOOTH_BUILD_C_ABI=ON
     - name: Build
       run: cmake --build build
     - name: Check exported symbols
