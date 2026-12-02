@@ -2,7 +2,12 @@
 ##  CMakeLists.txt
 ##  Bluetooth
 ##
-##  Builds `libbluetooth-util.so.0` — the non-socket half of the
+##  Builds the Bluetooth Swift library, shared, in the compiler's resource
+##  directory, for a system image (Buildroot and the like) whose programs
+##  link it like the system's own.
+##
+##  With BLUETOOTH_BUILD_C_ABI, builds instead
+##  `libbluetooth-util.so.0` — the non-socket half of the
 ##  libbluetooth ABI (the `bluetooth.c` entry points plus the `bt_uuid_*`
 ##  family), implemented in Swift.
 ##
@@ -21,7 +26,7 @@
 ##  language with Makefiles.
 ##
 ##  Usage:
-##      cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+##      cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBLUETOOTH_BUILD_C_ABI=ON
 ##      cmake --build build
 ##      cmake --build build --target check-exports
 ##      cmake --install build --prefix /usr/local
@@ -44,6 +49,9 @@ project(BluetoothABI
 # Options
 # ---------------------------------------------------------------------
 
+option(BLUETOOTH_BUILD_C_ABI
+    "Build libbluetooth-util, the C ABI, rather than the shared Bluetooth library" OFF)
+option(BUILD_SHARED_LIBS "Build shared libraries" ON)
 option(BLUETOOTH_ABI_SHARED
     "Build the shared library (off builds the static archives only)" ON)
 
@@ -68,6 +76,9 @@ if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
 endif()
 
 include(GNUInstallDirs)
+
+# Every module in one directory, which the library's installs from.
+set(CMAKE_Swift_MODULE_DIRECTORY ${CMAKE_BINARY_DIR}/swift)
 
 # ---------------------------------------------------------------------
 # CBluetooth — the C surface
@@ -139,6 +150,7 @@ else()
         OUTPUT "${BLUETOOTH_GENERATED_OUTPUT}/.generator-built"
         COMMAND "${CMAKE_COMMAND}" -E env
                 SWIFTPM_BLUETOOTH_CABI=0
+                SWIFTPM_ENABLE_MACROS=0
                 "${SWIFT_EXECUTABLE}" build --product GenerateBluetooth
                 --package-path "${CMAKE_CURRENT_SOURCE_DIR}"
         COMMAND "${CMAKE_COMMAND}" -E touch
@@ -153,6 +165,7 @@ else()
             OUTPUT "${generated}"
             COMMAND "${CMAKE_COMMAND}" -E env
                     SWIFTPM_BLUETOOTH_CABI=0
+                    SWIFTPM_ENABLE_MACROS=0
                     "${SWIFT_EXECUTABLE}" run --skip-build
                     --package-path "${CMAKE_CURRENT_SOURCE_DIR}"
                     GenerateBluetooth
@@ -179,7 +192,13 @@ file(GLOB BLUETOOTH_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/Sources/Bluetooth/*.swift"
     "${CMAKE_CURRENT_SOURCE_DIR}/Sources/Bluetooth/Extensions/*.swift")
 
-add_library(Bluetooth STATIC
+if(BLUETOOTH_BUILD_C_ABI)
+    set(BLUETOOTH_LIBRARY_TYPE STATIC)
+else()
+    set(BLUETOOTH_LIBRARY_TYPE)
+endif()
+
+add_library(Bluetooth ${BLUETOOTH_LIBRARY_TYPE}
     ${BLUETOOTH_SOURCES}
     ${BLUETOOTH_GENERATED_SOURCES})
 
@@ -191,6 +210,43 @@ set_target_properties(Bluetooth PROPERTIES
 # SwiftPM.
 target_compile_options(Bluetooth PRIVATE
     "SHELL:-package-name Bluetooth")
+
+# ---------------------------------------------------------------------
+# The Swift library, for a system image
+# ---------------------------------------------------------------------
+#
+# Without BLUETOOTH_BUILD_C_ABI, Bluetooth is all there is: a library in
+# the Swift resource directory, which the rest of this file's C ABI is not.
+
+if(NOT BLUETOOTH_BUILD_C_ABI)
+    # The Swift resource directory's name for the system: `linux`.
+    if(NOT SWIFT_SYSTEM_NAME)
+        string(TOLOWER "${CMAKE_SYSTEM_NAME}" SWIFT_SYSTEM_NAME)
+    endif()
+    # The directory of the resource directory that holds modules for the
+    # target's architecture. When cross compiling, set this (or
+    # CMAKE_SYSTEM_PROCESSOR) to the target's.
+    if(NOT SWIFT_SYSTEM_ARCH)
+        set(SWIFT_SYSTEM_ARCH "${CMAKE_SYSTEM_PROCESSOR}")
+    endif()
+    set(BLUETOOTH_INSTALL_LIBDIR "lib/swift/${SWIFT_SYSTEM_NAME}" CACHE STRING
+        "Where the library installs, under the prefix")
+    set(BLUETOOTH_INSTALL_SWIFTMODULEDIR "${BLUETOOTH_INSTALL_LIBDIR}/${SWIFT_SYSTEM_ARCH}" CACHE STRING
+        "Where the Swift module installs, under the prefix")
+
+    set_target_properties(Bluetooth PROPERTIES
+        INTERFACE_INCLUDE_DIRECTORIES ${CMAKE_Swift_MODULE_DIRECTORY})
+    install(TARGETS Bluetooth
+        ARCHIVE DESTINATION ${BLUETOOTH_INSTALL_LIBDIR}
+        LIBRARY DESTINATION ${BLUETOOTH_INSTALL_LIBDIR}
+        RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+    install(FILES
+            ${CMAKE_Swift_MODULE_DIRECTORY}/Bluetooth.swiftmodule
+            ${CMAKE_Swift_MODULE_DIRECTORY}/Bluetooth.swiftdoc
+        DESTINATION ${BLUETOOTH_INSTALL_SWIFTMODULEDIR}
+        OPTIONAL)
+    return()
+endif()
 
 # ---------------------------------------------------------------------
 # BluetoothABI — the Swift implementations of the C entry points
