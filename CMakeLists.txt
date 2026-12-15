@@ -245,6 +245,28 @@ if(NOT BLUETOOTH_BUILD_C_ABI)
             ${CMAKE_Swift_MODULE_DIRECTORY}/Bluetooth.swiftdoc
         DESTINATION ${BLUETOOTH_INSTALL_SWIFTMODULEDIR}
         OPTIONAL)
+
+    # BluetoothGATT, the attribute protocol and GATT over Bluetooth, a
+    # library of its own as Package.swift has it.
+    file(GLOB BLUETOOTH_GATT_SOURCES CONFIGURE_DEPENDS
+        "${CMAKE_CURRENT_SOURCE_DIR}/Sources/BluetoothGATT/*.swift"
+        "${CMAKE_CURRENT_SOURCE_DIR}/Sources/BluetoothGATT/Extensions/*.swift")
+    add_library(BluetoothGATT ${BLUETOOTH_GATT_SOURCES})
+    set_target_properties(BluetoothGATT PROPERTIES
+        Swift_MODULE_NAME BluetoothGATT
+        INTERFACE_INCLUDE_DIRECTORIES ${CMAKE_Swift_MODULE_DIRECTORY})
+    target_compile_options(BluetoothGATT PRIVATE
+        "SHELL:-package-name Bluetooth")
+    target_link_libraries(BluetoothGATT PUBLIC Bluetooth)
+    install(TARGETS BluetoothGATT
+        ARCHIVE DESTINATION ${BLUETOOTH_INSTALL_LIBDIR}
+        LIBRARY DESTINATION ${BLUETOOTH_INSTALL_LIBDIR}
+        RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+    install(FILES
+            ${CMAKE_Swift_MODULE_DIRECTORY}/BluetoothGATT.swiftmodule
+            ${CMAKE_Swift_MODULE_DIRECTORY}/BluetoothGATT.swiftdoc
+        DESTINATION ${BLUETOOTH_INSTALL_SWIFTMODULEDIR}
+        OPTIONAL)
     return()
 endif()
 
