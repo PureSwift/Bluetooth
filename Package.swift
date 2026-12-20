@@ -72,6 +72,10 @@ var package = Package(
                 generated at build time and remain available without it.
                 """
         ),
+        .trait(
+            name: "DisableCoreBluetoothInterop",
+            description: "Build without the SDK CoreBluetooth convenience extensions, for packages implementing CoreBluetooth itself."
+        ),
         .default(enabledTraits: [])
     ],
     targets: [
