@@ -389,10 +389,6 @@
       "name": "GSI Laboratories, Inc."
     },
     {
-      "uuid": 65179,
-      "name": "Samsara Networks, Inc"
-    },
-    {
       "uuid": 65178,
       "name": "Estimote"
     },
@@ -550,11 +546,11 @@
     },
     {
       "uuid": 65139,
-      "name": "Abbott (formerly St. Jude Medical, Inc.)"
+      "name": "Abbott Medical (formerly St. Jude Medical, Inc.)"
     },
     {
       "uuid": 65138,
-      "name": "Abbott (formerly St. Jude Medical, Inc.)"
+      "name": "Abbott Medical (formerly St. Jude Medical, Inc.)"
     },
     {
       "uuid": 65137,
@@ -2121,14 +2117,6 @@
       "name": "Guard RFID Solutions Inc."
     },
     {
-      "uuid": 64741,
-      "name": "Samsara Networks, Inc"
-    },
-    {
-      "uuid": 64740,
-      "name": "Samsara Networks, Inc"
-    },
-    {
       "uuid": 64739,
       "name": "Smith & Nephew Medical Limited"
     },
@@ -2489,14 +2477,6 @@
       "name": "CCC del Uruguay"
     },
     {
-      "uuid": 64647,
-      "name": "Samsara Networks, Inc"
-    },
-    {
-      "uuid": 64646,
-      "name": "Samsara Networks, Inc"
-    },
-    {
       "uuid": 64645,
       "name": "Zhejiang Huanfu Technology Co., LTD"
     },
@@ -2539,10 +2519,6 @@
     {
       "uuid": 64635,
       "name": "Testo SE & Co. KGaA"
-    },
-    {
-      "uuid": 64634,
-      "name": "Outshiny India Private Limited"
     },
     {
       "uuid": 64633,
@@ -2765,7 +2741,15 @@
       "name": "Atmosic Technologies, Inc."
     },
     {
+      "uuid": 64578,
+      "name": "Atmosic Technologies, Inc."
+    },
+    {
       "uuid": 64577,
+      "name": "Yoto Limited"
+    },
+    {
+      "uuid": 64576,
       "name": "Yoto Limited"
     },
     {
@@ -2827,6 +2811,122 @@
     {
       "uuid": 64560,
       "name": "Arashi Vision Inc."
+    },
+    {
+      "uuid": 64559,
+      "name": "Arashi Vision Inc."
+    },
+    {
+      "uuid": 64558,
+      "name": "Arashi Vision Inc."
+    },
+    {
+      "uuid": 64557,
+      "name": "Arashi Vision Inc."
+    },
+    {
+      "uuid": 64556,
+      "name": "Verkada Inc."
+    },
+    {
+      "uuid": 64555,
+      "name": "Elder Technologies, Inc"
+    },
+    {
+      "uuid": 64554,
+      "name": "Troo Corporation"
+    },
+    {
+      "uuid": 64553,
+      "name": "Google LLC"
+    },
+    {
+      "uuid": 64552,
+      "name": "TechnoPartner Tecnologia Ltda."
+    },
+    {
+      "uuid": 64551,
+      "name": "Barking Labs Corp."
+    },
+    {
+      "uuid": 64550,
+      "name": "Hudl, Inc."
+    },
+    {
+      "uuid": 64549,
+      "name": "Trackonomy Systems, Inc."
+    },
+    {
+      "uuid": 64548,
+      "name": "Electronics and Telecommunications Research Institute"
+    },
+    {
+      "uuid": 64547,
+      "name": "Helvar Oy Ab"
+    },
+    {
+      "uuid": 64546,
+      "name": "InPlay, Inc."
+    },
+    {
+      "uuid": 64545,
+      "name": "Plejd AB"
+    },
+    {
+      "uuid": 64544,
+      "name": "PreStartGo Pty Ltd"
+    },
+    {
+      "uuid": 64543,
+      "name": "Eight Sleep Inc."
+    },
+    {
+      "uuid": 64542,
+      "name": "Atomis Inc."
+    },
+    {
+      "uuid": 64541,
+      "name": "BKS GmbH"
+    },
+    {
+      "uuid": 64540,
+      "name": "DS TAGS Group B.V."
+    },
+    {
+      "uuid": 64539,
+      "name": "InVue Security Products Inc"
+    },
+    {
+      "uuid": 64538,
+      "name": "Hitachi Industrial Equipment Systems Co.,Ltd."
+    },
+    {
+      "uuid": 64537,
+      "name": "Shenzhen Deltron Intelligent Innovation Technology Co., Ltd."
+    },
+    {
+      "uuid": 64536,
+      "name": "Apple Inc."
+    },
+    {
+      "uuid": 64535,
+      "name": "Spotify Europe Ab"
+    },
+    {
+      "uuid": 64534,
+      "name": "Onera B.V."
+    },
+    {
+      "uuid": 64533,
+      "name": "SpartanLync Technologies Corp."
+    },
+    {
+      "uuid": 64532,
+      "name": "Senti Technologies Private Limited"
+    },
+    {
+      "uuid": 64531,
+      "name": "OpenBikeControl UG"
     }
   ]
 }
