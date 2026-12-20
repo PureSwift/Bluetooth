@@ -374,6 +374,11 @@
       "uuid": 6239,
       "name": "Generic Voice Assistant",
       "id": "org.bluetooth.service.generic_voice_assistant"
+    },
+    {
+      "uuid": 6240,
+      "name": "Tire Pressure Monitoring System",
+      "id": "org.bluetooth.service.tire_pressure_monitoring_system"
     }
   ]
 }

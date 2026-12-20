@@ -1,6 +1,474 @@
 {
   "companyIdentifiers": [
     {
+      "value": 4448,
+      "name": "ĀMUA INNOVATION LIMITED"
+    },
+    {
+      "value": 4447,
+      "name": "ATCOR MEDICAL PTY LTD"
+    },
+    {
+      "value": 4446,
+      "name": "Nirva Labs, Inc."
+    },
+    {
+      "value": 4445,
+      "name": "livetec Engineering office GmbH"
+    },
+    {
+      "value": 4444,
+      "name": "Onera B.V."
+    },
+    {
+      "value": 4443,
+      "name": "Mijo Connected, Inc."
+    },
+    {
+      "value": 4442,
+      "name": "Shanghai Landing Site Information Technology Co., Ltd."
+    },
+    {
+      "value": 4441,
+      "name": "Unmatched"
+    },
+    {
+      "value": 4440,
+      "name": "Rosenberger Hochfrequenztechnik GmbH & Co. KG"
+    },
+    {
+      "value": 4439,
+      "name": "Springs Window Fashions, LLC"
+    },
+    {
+      "value": 4438,
+      "name": "Dongguan Edifier Esports Technology Co., Ltd."
+    },
+    {
+      "value": 4437,
+      "name": "Atlas Technologies Limited"
+    },
+    {
+      "value": 4436,
+      "name": "Shenzhen Jusi Artificial Intelligence Technology Co., Ltd"
+    },
+    {
+      "value": 4435,
+      "name": "Humax"
+    },
+    {
+      "value": 4434,
+      "name": "LIMITED LIABILITY COMPANY “SFERA TELEMATICS”"
+    },
+    {
+      "value": 4433,
+      "name": "MEIKO Maschinenbau GmbH & Co. KG"
+    },
+    {
+      "value": 4432,
+      "name": "Kaz USA, Inc."
+    },
+    {
+      "value": 4431,
+      "name": "Electronic Silk Road (Shenzhen) Tech Co., Ltd"
+    },
+    {
+      "value": 4430,
+      "name": "AutoStoa LLC"
+    },
+    {
+      "value": 4429,
+      "name": "LightingSoft AG"
+    },
+    {
+      "value": 4428,
+      "name": "Acin Instrumenten B.V."
+    },
+    {
+      "value": 4427,
+      "name": "Triciti Coverage LLC"
+    },
+    {
+      "value": 4426,
+      "name": "ASIMUT SOFTWARE ApS"
+    },
+    {
+      "value": 4425,
+      "name": "ITOKI CORPORATION"
+    },
+    {
+      "value": 4424,
+      "name": "Revelyst, Inc."
+    },
+    {
+      "value": 4423,
+      "name": "NESTLE PURINA PETCARE COMPANY"
+    },
+    {
+      "value": 4422,
+      "name": "Murray Blair Pty Ltd"
+    },
+    {
+      "value": 4421,
+      "name": "Hon Hai Precision Ind. Co., Ltd."
+    },
+    {
+      "value": 4420,
+      "name": "GENXUNITED HOLDINGS INC."
+    },
+    {
+      "value": 4419,
+      "name": "Shenzhen HJT Electronics Co., Ltd."
+    },
+    {
+      "value": 4418,
+      "name": "Eight Sleep Inc."
+    },
+    {
+      "value": 4417,
+      "name": "AXsensor AB (publ)"
+    },
+    {
+      "value": 4416,
+      "name": "WEGZWEI GmbH"
+    },
+    {
+      "value": 4415,
+      "name": "Dreamarea Inc."
+    },
+    {
+      "value": 4414,
+      "name": "Westinghouse Air Brake Technologies Corporation"
+    },
+    {
+      "value": 4413,
+      "name": "Venndelta Pty Ltd"
+    },
+    {
+      "value": 4412,
+      "name": "SOTI INC."
+    },
+    {
+      "value": 4411,
+      "name": "ONiO AS"
+    },
+    {
+      "value": 4410,
+      "name": "Celadon, Inc."
+    },
+    {
+      "value": 4409,
+      "name": "NaturalCycles Nordic AB"
+    },
+    {
+      "value": 4408,
+      "name": "Crane Aerospace & Electronics"
+    },
+    {
+      "value": 4407,
+      "name": "Eberlein Innovations EOOD"
+    },
+    {
+      "value": 4406,
+      "name": "Loop"
+    },
+    {
+      "value": 4405,
+      "name": "Shenzhen GetD Technology Co.,Ltd."
+    },
+    {
+      "value": 4404,
+      "name": "Barksdale, Inc."
+    },
+    {
+      "value": 4403,
+      "name": "THEKEEON Co., Ltd."
+    },
+    {
+      "value": 4402,
+      "name": "Nicrew Technology Co., Limited"
+    },
+    {
+      "value": 4401,
+      "name": "Chirp Innovation, LLC"
+    },
+    {
+      "value": 4400,
+      "name": "Pi Variables, Inc."
+    },
+    {
+      "value": 4399,
+      "name": "SECANDA Systems AG"
+    },
+    {
+      "value": 4398,
+      "name": "Oticon Medical AB"
+    },
+    {
+      "value": 4397,
+      "name": "Aktiia SA"
+    },
+    {
+      "value": 4396,
+      "name": "mees audio technology., co.ltd."
+    },
+    {
+      "value": 4395,
+      "name": "IXI Eyewear Oy"
+    },
+    {
+      "value": 4394,
+      "name": "Flowil International Lighting (Holding) B.V."
+    },
+    {
+      "value": 4393,
+      "name": "I.T.O. Vaarwegmarkering B.V."
+    },
+    {
+      "value": 4392,
+      "name": "NIC IMPEX"
+    },
+    {
+      "value": 4391,
+      "name": "Permobil AB"
+    },
+    {
+      "value": 4390,
+      "name": "Hakemann GmbH & Co. KG"
+    },
+    {
+      "value": 4389,
+      "name": "Wavarts Technologies, Co., Ltd"
+    },
+    {
+      "value": 4388,
+      "name": "DOLLAR JUDGE INC"
+    },
+    {
+      "value": 4387,
+      "name": "Hudl, Inc."
+    },
+    {
+      "value": 4386,
+      "name": "FUSE BLUEJAY LIMITED"
+    },
+    {
+      "value": 4385,
+      "name": "ennos ag"
+    },
+    {
+      "value": 4384,
+      "name": "PI-CRYSTAL INC."
+    },
+    {
+      "value": 4383,
+      "name": "iAppliance Inc."
+    },
+    {
+      "value": 4382,
+      "name": "DS TAGS Group B.V."
+    },
+    {
+      "value": 4381,
+      "name": "Commodore International Corporation"
+    },
+    {
+      "value": 4380,
+      "name": "Techavtomatica"
+    },
+    {
+      "value": 4379,
+      "name": "DIGITANIMAL S.L."
+    },
+    {
+      "value": 4378,
+      "name": "BOKE Drivers Co., Ltd."
+    },
+    {
+      "value": 4377,
+      "name": "TSUKURUBAI, LIMITED LIABILITY COMPANY"
+    },
+    {
+      "value": 4376,
+      "name": "Villeroy & Boch AG"
+    },
+    {
+      "value": 4375,
+      "name": "Tive, Inc."
+    },
+    {
+      "value": 4374,
+      "name": "ALLRA LIMITED"
+    },
+    {
+      "value": 4373,
+      "name": "Thermia Aktiebolag"
+    },
+    {
+      "value": 4372,
+      "name": "Metabowerke GmbH"
+    },
+    {
+      "value": 4371,
+      "name": "ONXMAPS, INC"
+    },
+    {
+      "value": 4370,
+      "name": "JustTec GmbH"
+    },
+    {
+      "value": 4369,
+      "name": "RAPSODO PTE. LTD."
+    },
+    {
+      "value": 4368,
+      "name": "Hamaton Inc.,"
+    },
+    {
+      "value": 4367,
+      "name": "Nylint, LLC"
+    },
+    {
+      "value": 4366,
+      "name": "Gigawit Electronics LTD"
+    },
+    {
+      "value": 4365,
+      "name": "ARETA AI INC."
+    },
+    {
+      "value": 4364,
+      "name": "rescuetrack GmbH"
+    },
+    {
+      "value": 4363,
+      "name": "SIGMA CORPORATION"
+    },
+    {
+      "value": 4362,
+      "name": "OnRace Motorsports"
+    },
+    {
+      "value": 4361,
+      "name": "Hamodaz Corporation"
+    },
+    {
+      "value": 4360,
+      "name": "BEMER Int. AG"
+    },
+    {
+      "value": 4359,
+      "name": "Optrel AG"
+    },
+    {
+      "value": 4358,
+      "name": "Flicfit inc."
+    },
+    {
+      "value": 4357,
+      "name": "Cirrus Design Corporation"
+    },
+    {
+      "value": 4356,
+      "name": "Daiichi Elektronik Sanayi ve Ticaret. A.S."
+    },
+    {
+      "value": 4355,
+      "name": "BRISANT SECURE LTD"
+    },
+    {
+      "value": 4354,
+      "name": "Temple Private Limited"
+    },
+    {
+      "value": 4353,
+      "name": "Nearfaces UG (haftungsbeschränkt)"
+    },
+    {
+      "value": 4352,
+      "name": "miThings"
+    },
+    {
+      "value": 4351,
+      "name": "Sonus Faber spa"
+    },
+    {
+      "value": 4350,
+      "name": "Daisen Electronic Industrial Co., Ltd."
+    },
+    {
+      "value": 4349,
+      "name": "Neurabody Inc."
+    },
+    {
+      "value": 4348,
+      "name": "CITECH CO.,LTD."
+    },
+    {
+      "value": 4347,
+      "name": "Hydratune Australia Pty Ltd"
+    },
+    {
+      "value": 4346,
+      "name": "QPlay Ltd"
+    },
+    {
+      "value": 4345,
+      "name": "Even Realities Ltd."
+    },
+    {
+      "value": 4344,
+      "name": "IONLINE INTERNET SERVICE PROVIDER"
+    },
+    {
+      "value": 4343,
+      "name": "HEX INNOVATE (UK) LIMITED"
+    },
+    {
+      "value": 4342,
+      "name": "Pressure Systems International, Inc."
+    },
+    {
+      "value": 4341,
+      "name": "Shenzhen DeepX Technology Co., Ltd."
+    },
+    {
+      "value": 4340,
+      "name": "SUPERARK LTD"
+    },
+    {
+      "value": 4339,
+      "name": "EURODIMA GmbH & CoKG"
+    },
+    {
+      "value": 4338,
+      "name": "CHIGEE TECHNOLOGY CO., LTD."
+    },
+    {
+      "value": 4337,
+      "name": "Ralston Instruments, LLC"
+    },
+    {
+      "value": 4336,
+      "name": "RFID N PRINT PTY LTD"
+    },
+    {
+      "value": 4335,
+      "name": "Keto-Check Inc."
+    },
+    {
+      "value": 4334,
+      "name": "Shanghai XYLink Limited Corporation"
+    },
+    {
+      "value": 4333,
+      "name": "BRITA SE"
+    },
+    {
+      "value": 4332,
+      "name": "ZELP LTD"
+    },
+    {
       "value": 4331,
       "name": "Fontaine Fifth Wheel Company"
     },
@@ -161,10 +629,6 @@
       "name": "OPICA GmbH"
     },
     {
-      "value": 4291,
-      "name": "TECH FASS s.r.o."
-    },
-    {
       "value": 4290,
       "name": "SainStore Technology Co., Ltd."
     },
@@ -283,10 +747,6 @@
     {
       "value": 4261,
       "name": "Cebreo Medical A/S"
-    },
-    {
-      "value": 4260,
-      "name": "RAPIDISE TECHNOLOGY PRIVATE LIMITED"
     },
     {
       "value": 4259,
@@ -1197,10 +1657,6 @@
       "name": "HyolimXE Co., Ltd."
     },
     {
-      "value": 3936,
-      "name": "Quilt Systems, Inc."
-    },
-    {
       "value": 3935,
       "name": "ROBSON SRL"
     },
@@ -1293,10 +1749,6 @@
       "name": "IYO INC."
     },
     {
-      "value": 3912,
-      "name": "Shenzhen Xinfeiyi Technology Co., Ltd."
-    },
-    {
       "value": 3911,
       "name": "Lodestar Technology Inc."
     },
@@ -1315,10 +1767,6 @@
     {
       "value": 3907,
       "name": "12mm Health Technology (Hainan) Co., Ltd."
-    },
-    {
-      "value": 3906,
-      "name": "LINKEDCHIP TECHNOLOGY INC"
     },
     {
       "value": 3905,
@@ -1545,10 +1993,6 @@
       "name": "LION GROUP, INC."
     },
     {
-      "value": 3849,
-      "name": "ANC CHINA LIMITED"
-    },
-    {
       "value": 3848,
       "name": "Lezyne USA Inc."
     },
@@ -1613,10 +2057,6 @@
       "name": "Aseptico, Inc."
     },
     {
-      "value": 3832,
-      "name": "IoT Solutions Malta Limited"
-    },
-    {
       "value": 3831,
       "name": "Trackonomy Systems, Inc."
     },
@@ -1631,10 +2071,6 @@
     {
       "value": 3827,
       "name": "Monil AS"
-    },
-    {
-      "value": 3826,
-      "name": "CAPTAIN BLINK"
     },
     {
       "value": 3825,
@@ -1861,10 +2297,6 @@
       "name": "THERMY LTD"
     },
     {
-      "value": 3769,
-      "name": "egojin co,.ltd"
-    },
-    {
       "value": 3767,
       "name": "Embedded Solutions LLC"
     },
@@ -1915,10 +2347,6 @@
     {
       "value": 3755,
       "name": "STEYR Sport GmbH"
-    },
-    {
-      "value": 3754,
-      "name": "Hive Soundz inc."
     },
     {
       "value": 3753,
@@ -1994,7 +2422,7 @@
     },
     {
       "value": 3734,
-      "name": "Skeed,co,Ltd."
+      "name": "SCSK Corporation"
     },
     {
       "value": 3733,
@@ -2137,10 +2565,6 @@
       "name": "Adventures of the Persistently Impaired (and other tales) Limited"
     },
     {
-      "value": 3698,
-      "name": "TOR.AI LIMITED"
-    },
-    {
       "value": 3697,
       "name": "ENABLEWEAR LLC"
     },
@@ -2179,10 +2603,6 @@
     {
       "value": 3685,
       "name": "Daikin Industries, LTD"
-    },
-    {
-      "value": 3684,
-      "name": "HuiTong intelligence Company Limited"
     },
     {
       "value": 3683,
@@ -2697,10 +3117,6 @@
       "name": "TAMADIC Co., Ltd."
     },
     {
-      "value": 3553,
-      "name": "Outshiny India Private Limited"
-    },
-    {
       "value": 3552,
       "name": "KNOG PTY. LTD."
     },
@@ -3149,10 +3565,6 @@
       "name": "DYNAMOX S/A"
     },
     {
-      "value": 3436,
-      "name": "Ambient IoT Pty Ltd"
-    },
-    {
       "value": 3435,
       "name": "Crane Payment Innovations, Inc."
     },
@@ -3187,10 +3599,6 @@
     {
       "value": 3427,
       "name": "SKF France"
-    },
-    {
-      "value": 3426,
-      "name": "MEBSTER s.r.o."
     },
     {
       "value": 3425,
@@ -3345,10 +3753,6 @@
       "name": "Frost Solutions, LLC"
     },
     {
-      "value": 3385,
-      "name": "Systemic Games, LLC"
-    },
-    {
       "value": 3384,
       "name": "CycLock"
     },
@@ -3414,7 +3818,7 @@
     },
     {
       "value": 3368,
-      "name": "FUJITSU COMPONENT LIMITED"
+      "name": "Meiko Electronic Components Co., Ltd."
     },
     {
       "value": 3367,
@@ -3569,10 +3973,6 @@
       "name": "KEEPEN"
     },
     {
-      "value": 3327,
-      "name": "Ergodriven Inc"
-    },
-    {
       "value": 3326,
       "name": "Thule Group AB"
     },
@@ -3662,7 +4062,7 @@
     },
     {
       "value": 3302,
-      "name": "McWong International, Inc."
+      "name": "mwConnect"
     },
     {
       "value": 3301,
@@ -3821,10 +4221,6 @@
       "name": "Pricer AB"
     },
     {
-      "value": 3260,
-      "name": "TROX GmbH"
-    },
-    {
       "value": 3259,
       "name": "Emlid Tech Kft."
     },
@@ -3935,10 +4331,6 @@
     {
       "value": 3231,
       "name": "Dragonfly Energy Corp."
-    },
-    {
-      "value": 3230,
-      "name": "ECCEL CORPORATION SAS"
     },
     {
       "value": 3229,
@@ -4135,10 +4527,6 @@
     {
       "value": 3178,
       "name": "CONSORCIO TRUST CONTROL - NETTEL"
-    },
-    {
-      "value": 3177,
-      "name": "BLITZ electric motors. LTD"
     },
     {
       "value": 3176,
@@ -5089,10 +5477,6 @@
       "name": "Sensitech, Inc."
     },
     {
-      "value": 2923,
-      "name": "Samsara Networks, Inc"
-    },
-    {
       "value": 2922,
       "name": "Dymo"
     },
@@ -5103,10 +5487,6 @@
     {
       "value": 2920,
       "name": "Quha oy"
-    },
-    {
-      "value": 2919,
-      "name": "CleanSpace Technology Pty Ltd"
     },
     {
       "value": 2918,
@@ -5533,10 +5913,6 @@
       "name": "701x Inc."
     },
     {
-      "value": 2802,
-      "name": "Shanghai All Link Microelectronics Co.,Ltd"
-    },
-    {
       "value": 2801,
       "name": "CRADERS,CO.,LTD"
     },
@@ -5647,10 +6023,6 @@
     {
       "value": 2770,
       "name": "Lautsprecher Teufel GmbH"
-    },
-    {
-      "value": 2769,
-      "name": "EAGLE KINGDOM TECHNOLOGIES LIMITED"
     },
     {
       "value": 2768,
@@ -6037,10 +6409,6 @@
       "name": "Pac Sane Limited"
     },
     {
-      "value": 2669,
-      "name": "KUUKANJYOKIN Co.,Ltd."
-    },
-    {
       "value": 2668,
       "name": "Pokkels"
     },
@@ -6217,10 +6585,6 @@
       "name": "Galileo Technology Limited"
     },
     {
-      "value": 2618,
-      "name": "Incotex Co. Ltd."
-    },
-    {
       "value": 2617,
       "name": "BLUETICKETING SRL"
     },
@@ -6330,7 +6694,7 @@
     },
     {
       "value": 2588,
-      "name": "INPEAK S.C."
+      "name": "INPEAK sp. z o.o."
     },
     {
       "value": 2587,
@@ -6351,10 +6715,6 @@
     {
       "value": 2583,
       "name": "Plume Design Inc"
-    },
-    {
-      "value": 2582,
-      "name": "RIDE VISION LTD"
     },
     {
       "value": 2581,
@@ -6395,10 +6755,6 @@
     {
       "value": 2572,
       "name": "Shanghai Yidian Intelligent Technology Co., Ltd."
-    },
-    {
-      "value": 2571,
-      "name": "SIANA Systems"
     },
     {
       "value": 2570,
@@ -6901,10 +7257,6 @@
       "name": "Cello Hill, LLC"
     },
     {
-      "value": 2437,
-      "name": "Lumos Health Inc."
-    },
-    {
       "value": 2436,
       "name": "TeraTron GmbH"
     },
@@ -7265,10 +7617,6 @@
       "name": "Yukai Engineering Inc."
     },
     {
-      "value": 2340,
-      "name": "Fundacion Tecnalia Research and Innovation"
-    },
-    {
       "value": 2339,
       "name": "JSB TECH PTE LTD"
     },
@@ -7309,10 +7657,6 @@
       "name": "NO SMD LIMITED"
     },
     {
-      "value": 2328,
-      "name": "Technosphere Labs Pvt. Ltd."
-    },
-    {
       "value": 2327,
       "name": "ASR Microelectronics(ShenZhen)Co., Ltd."
     },
@@ -7351,10 +7695,6 @@
     {
       "value": 2318,
       "name": "OPTIMUSIOT TECH LLP"
-    },
-    {
-      "value": 2317,
-      "name": "IOT Invent GmbH"
     },
     {
       "value": 2316,
@@ -8245,10 +8585,6 @@
       "name": "8Power Limited"
     },
     {
-      "value": 2083,
-      "name": "Nexite Ltd"
-    },
-    {
       "value": 2082,
       "name": "adafruit industries"
     },
@@ -8411,10 +8747,6 @@
     {
       "value": 2042,
       "name": "Klipsch Group, Inc."
-    },
-    {
-      "value": 2041,
-      "name": "Direct Communication Solutions, Inc."
     },
     {
       "value": 2040,
@@ -8839,10 +9171,6 @@
     {
       "value": 1928,
       "name": "BubblyNet, LLC"
-    },
-    {
-      "value": 1926,
-      "name": "HLP Controls Pty Limited"
     },
     {
       "value": 1925,
@@ -9307,10 +9635,6 @@
     {
       "value": 1803,
       "name": "Element Products, Inc."
-    },
-    {
-      "value": 1802,
-      "name": "Huf Hülsbeck & Fürst GmbH & Co. KG"
     },
     {
       "value": 1801,
@@ -9907,10 +10231,6 @@
     {
       "value": 1640,
       "name": "Bleb Technology srl"
-    },
-    {
-      "value": 1639,
-      "name": "Spark Technology Labs Inc."
     },
     {
       "value": 1638,
@@ -11261,10 +11581,6 @@
       "name": "Axes System sp. z o. o."
     },
     {
-      "value": 1287,
-      "name": "Yellowcog"
-    },
-    {
       "value": 1286,
       "name": "Hager"
     },
@@ -12181,10 +12497,6 @@
       "name": "ZF OPENMATICS s.r.o."
     },
     {
-      "value": 1033,
-      "name": "RYSE INC."
-    },
-    {
       "value": 1032,
       "name": "ToGetHome Inc."
     },
@@ -12275,10 +12587,6 @@
     {
       "value": 1008,
       "name": "CLINK"
-    },
-    {
-      "value": 1007,
-      "name": "foolography GmbH"
     },
     {
       "value": 1006,
@@ -12442,7 +12750,7 @@
     },
     {
       "value": 965,
-      "name": "St. Jude Medical, Inc."
+      "name": "Abbott Medical"
     },
     {
       "value": 964,
@@ -12870,7 +13178,7 @@
     },
     {
       "value": 852,
-      "name": "TOPPAN FORMS CO.,LTD."
+      "name": "TOPPAN, Inc."
     },
     {
       "value": 851,
@@ -13231,10 +13539,6 @@
     {
       "value": 749,
       "name": "HTC Corporation"
-    },
-    {
-      "value": 748,
-      "name": "Delta Systems, Inc"
     },
     {
       "value": 747,
@@ -13753,10 +14057,6 @@
       "name": "DDS, Inc."
     },
     {
-      "value": 611,
-      "name": "Identiv, Inc."
-    },
-    {
       "value": 610,
       "name": "Glacial Ridge Technologies"
     },
@@ -13818,7 +14118,7 @@
     },
     {
       "value": 594,
-      "name": "UKC Technosolution"
+      "name": "Restar Corporation"
     },
     {
       "value": 593,
@@ -13927,10 +14227,6 @@
     {
       "value": 564,
       "name": "FengFan (BeiJing) Technology Co, Ltd"
-    },
-    {
-      "value": 563,
-      "name": "Shenzhen SuLong Communication Ltd"
     },
     {
       "value": 562,
@@ -14218,7 +14514,7 @@
     },
     {
       "value": 480,
-      "name": "Widex A/S"
+      "name": "WS Audiology Denmark A/S"
     },
     {
       "value": 479,
@@ -15630,7 +15926,7 @@
     },
     {
       "value": 106,
-      "name": "LTIMINDTREE LIMITED"
+      "name": "LTM Limited"
     },
     {
       "value": 105,

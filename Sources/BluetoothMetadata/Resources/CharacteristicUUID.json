@@ -2519,6 +2519,46 @@
       "uuid": 11322,
       "name": "HID SCI Information",
       "id": "org.bluetooth.characteristic.hid_sci_information"
+    },
+    {
+      "uuid": 11323,
+      "name": "Tire Pressure",
+      "id": "org.bluetooth.characteristic.tire_pressure"
+    },
+    {
+      "uuid": 11324,
+      "name": "Tire Temperature",
+      "id": "org.bluetooth.characteristic.tire_temperature"
+    },
+    {
+      "uuid": 11325,
+      "name": "Tire Acceleration",
+      "id": "org.bluetooth.characteristic.tire_acceleration"
+    },
+    {
+      "uuid": 11326,
+      "name": "TPMS Properties",
+      "id": "org.bluetooth.characteristic.tpms_properties"
+    },
+    {
+      "uuid": 11327,
+      "name": "TPMS Duty Cycle",
+      "id": "org.bluetooth.characteristic.tpms_duty_cycle"
+    },
+    {
+      "uuid": 11328,
+      "name": "TPMS Position",
+      "id": "org.bluetooth.characteristic.tpms_position"
+    },
+    {
+      "uuid": 11329,
+      "name": "TPMS Signing Key",
+      "id": "org.bluetooth.characteristic.tpms_signing_key"
+    },
+    {
+      "uuid": 11330,
+      "name": "Cookware Device ID",
+      "id": "org.bluetooth.characteristic.cookware_device_id"
     }
   ]
 }

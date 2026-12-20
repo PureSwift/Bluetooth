@@ -72,6 +72,15 @@ import BluetoothGATT
         #expect(company != 77)
     }
 
+    #if Metadata && !os(WASI)
+    @Test func updatedSIGMetadata() {
+        let company: CompanyIdentifier = 0x1160
+        #expect(company.description == "ĀMUA INNOVATION LIMITED")
+        #expect(BluetoothUUID.bit16(0x1860).metadata?.name == "Tire Pressure Monitoring System")
+        #expect(BluetoothUUID.bit16(0x2C3B).metadata?.name == "Tire Pressure")
+    }
+    #endif
+
     #if canImport(BluetoothHCI)
     @Test func channelIdentifier() {
 
