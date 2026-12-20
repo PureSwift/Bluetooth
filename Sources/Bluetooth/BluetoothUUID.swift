@@ -370,7 +370,7 @@ public extension UUID {
 
 // MARK: - CoreBluetooth
 
-#if canImport(CoreBluetooth)
+#if canImport(CoreBluetooth) && !DisableCoreBluetoothInterop
 import CoreBluetooth
 
 public extension BluetoothUUID {
