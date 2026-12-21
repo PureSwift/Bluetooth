@@ -88,13 +88,17 @@ set(CMAKE_Swift_MODULE_DIRECTORY ${CMAKE_BINARY_DIR}/swift)
 # GPL-2.0-or-later, unlike the rest of this repository. See
 # Sources/CBluetooth/README.md.
 
-add_library(CBluetooth STATIC
-    Sources/CBluetooth/cbt_printf.c
-    Sources/CBluetooth/cbt_alloc.c
-    Sources/CBluetooth/cbt_scan.c)
+# Only the C ABI uses it. Its BlueZ headers are Linux's, so building it
+# everywhere broke the Swift library's build on other systems.
+if(BLUETOOTH_BUILD_C_ABI)
+    add_library(CBluetooth STATIC
+        Sources/CBluetooth/cbt_printf.c
+        Sources/CBluetooth/cbt_alloc.c
+        Sources/CBluetooth/cbt_scan.c)
 
-target_include_directories(CBluetooth PUBLIC
-    "${CMAKE_CURRENT_SOURCE_DIR}/Sources/CBluetooth/include")
+    target_include_directories(CBluetooth PUBLIC
+        "${CMAKE_CURRENT_SOURCE_DIR}/Sources/CBluetooth/include")
+endif()
 
 # ---------------------------------------------------------------------
 # Generated definitions
